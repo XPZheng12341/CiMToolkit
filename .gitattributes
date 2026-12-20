@@ -1,0 +1,5 @@
+Assets/Animo/AA_taichi/Animations/taichi_all_RootMotion.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/Animo/AA_taichi/Model/character.fbx filter=lfs diff=lfs merge=lfs -text
+Assets/Plugins/TextMesh[[:space:]]Pro/Resources/Fonts[[:space:]]&[[:space:]]Materials/AaFengKuangYuanShiRen[[:space:]]SDF.asset filter=lfs diff=lfs merge=lfs -text
+Assets/Sources/111/Ch41_nonPBR.fbx filter=lfs diff=lfs merge=lfs -text
+TaiChiMeditationToolkit.unitypackage.gz filter=lfs diff=lfs merge=lfs -text
