@@ -9,7 +9,6 @@ This resource package contains the core content extracted for the CiM project. T
 The prefab preserves the following key objects and their internal references:
 
 - `Directional Light (1)`: Uses `DayToDuskTransition` for light transitions.
-- `xianglu`: The incense burner, burning-incense particle effects, and related control components.
 - `character` and `Ch41_nonPBR`: Virtual instructor models, Animators, and TaiChi animation references.
 - `Particle System (1)`: The breathing sphere, with the `BubblePulse` periodic scaling effect.
 - `ModeSwitcher`: Controls the transition from TaiChi practice to the meditation stage. Adjust the relevant duration settings in the Inspector to change the TaiChi practice time.
